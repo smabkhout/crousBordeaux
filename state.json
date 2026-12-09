@@ -1,32 +1,24 @@
 {
   "totals": {
     "47": 0,
-    "48": 12
+    "48": 8
   },
   "items": [
     {
       "tool": 48,
-      "id": 105,
-      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
-      "rent": 40956,
+      "id": 249,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
+      "rent": 59188,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249"
     },
     {
       "tool": 48,
-      "id": 114,
-      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
-      "rent": 52883,
+      "id": 145,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "rent": 62505,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/114"
-    },
-    {
-      "tool": 48,
-      "id": 579,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 72151,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/579"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145"
     },
     {
       "tool": 48,
@@ -38,11 +30,11 @@
     },
     {
       "tool": 48,
-      "id": 330,
-      "address": "8 Rue Lucie Aubrac 33600 PESSAC",
-      "rent": 39755,
+      "id": 715,
+      "address": "42 rue Sauteyron 33000 BORDEAUX",
+      "rent": 52971,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
     },
     {
       "tool": 48,
@@ -54,38 +46,6 @@
     },
     {
       "tool": 48,
-      "id": 1971,
-      "address": "10 AV PREVOST 33400 TALENCE",
-      "rent": 42134,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1971"
-    },
-    {
-      "tool": 48,
-      "id": 1566,
-      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
-      "rent": 35779,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1566"
-    },
-    {
-      "tool": 48,
-      "id": 2249,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249"
-    },
-    {
-      "tool": 48,
-      "id": 2617,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 38635,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2617"
-    },
-    {
-      "tool": 48,
       "id": 3248,
       "address": "717 Avenue de PARIS 33310 LORMONT",
       "rent": 39000,
@@ -94,11 +54,19 @@
     },
     {
       "tool": 48,
-      "id": 700,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 26400,
+      "id": 3028,
+      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
+      "rent": 65802,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3028"
+    },
+    {
+      "tool": 48,
+      "id": 341,
+      "address": "29 av ABADIE 33100 BORDEAUX",
+      "rent": 38929,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/341"
     }
   ]
 }
