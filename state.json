@@ -46,19 +46,19 @@
     },
     {
       "tool": 48,
-      "id": 3028,
-      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
-      "rent": 65802,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3028"
-    },
-    {
-      "tool": 48,
       "id": 3248,
       "address": "717 Avenue de PARIS 33310 LORMONT",
       "rent": 39000,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+    },
+    {
+      "tool": 48,
+      "id": 3028,
+      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
+      "rent": 65802,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3028"
     },
     {
       "tool": 48,
