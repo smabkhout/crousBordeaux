@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 10
+    "48": 11
   },
   "items": [
     {
@@ -54,14 +54,6 @@
     },
     {
       "tool": 48,
-      "id": 138,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "rent": 40623,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/138"
-    },
-    {
-      "tool": 48,
       "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "rent": 45856,
@@ -78,11 +70,27 @@
     },
     {
       "tool": 48,
+      "id": 138,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "rent": 40623,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/138"
+    },
+    {
+      "tool": 48,
       "id": 1438,
       "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
       "rent": 49758,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438"
+    },
+    {
+      "tool": 48,
+      "id": 546,
+      "address": "10 AV PREVOST 33400 TALENCE",
+      "rent": 39293,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/546"
     }
   ]
 }
