@@ -62,14 +62,6 @@
     },
     {
       "tool": 48,
-      "id": 1438,
-      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
-      "rent": 49758,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438"
-    },
-    {
-      "tool": 48,
       "id": 970,
       "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
       "rent": 43678,
@@ -91,6 +83,14 @@
       "rent": 62505,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145"
+    },
+    {
+      "tool": 48,
+      "id": 1438,
+      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
+      "rent": 49758,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438"
     }
   ]
 }
