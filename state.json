@@ -22,14 +22,6 @@
     },
     {
       "tool": 48,
-      "id": 715,
-      "address": "42 rue Sauteyron 33000 BORDEAUX",
-      "rent": 52971,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
-    },
-    {
-      "tool": 48,
       "id": 970,
       "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
       "rent": 43678,
@@ -38,19 +30,19 @@
     },
     {
       "tool": 48,
-      "id": 3248,
-      "address": "717 Avenue de PARIS 33310 LORMONT",
-      "rent": 39000,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
-    },
-    {
-      "tool": 48,
       "id": 3028,
       "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
       "rent": 65802,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3028"
+    },
+    {
+      "tool": 48,
+      "id": 3248,
+      "address": "717 Avenue de PARIS 33310 LORMONT",
+      "rent": 39000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
     },
     {
       "tool": 48,
@@ -67,6 +59,14 @@
       "rent": 62505,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145"
+    },
+    {
+      "tool": 48,
+      "id": 715,
+      "address": "42 rue Sauteyron 33000 BORDEAUX",
+      "rent": 52971,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
     }
   ]
 }
