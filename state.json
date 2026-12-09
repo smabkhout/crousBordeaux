@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 9
+    "48": 10
   },
   "items": [
     {
@@ -62,6 +62,14 @@
     },
     {
       "tool": 48,
+      "id": 1566,
+      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
+      "rent": 35779,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1566"
+    },
+    {
+      "tool": 48,
       "id": 138,
       "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
       "rent": 40623,
@@ -70,11 +78,11 @@
     },
     {
       "tool": 48,
-      "id": 1566,
-      "address": "10 rue Robert ESCARPIT 33600 PESSAC",
-      "rent": 35779,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1566"
+      "id": 1438,
+      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
+      "rent": 49758,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438"
     }
   ]
 }
