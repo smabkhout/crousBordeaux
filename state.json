@@ -54,14 +54,6 @@
     },
     {
       "tool": 48,
-      "id": 970,
-      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
-      "rent": 43678,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/970"
-    },
-    {
-      "tool": 48,
       "id": 546,
       "address": "10 AV PREVOST 33400 TALENCE",
       "rent": 39293,
@@ -91,6 +83,14 @@
       "rent": 40623,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/138"
+    },
+    {
+      "tool": 48,
+      "id": 970,
+      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
+      "rent": 43678,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/970"
     }
   ]
 }
