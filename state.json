@@ -102,14 +102,6 @@
     },
     {
       "tool": 48,
-      "id": 3244,
-      "address": "64 boulevard des frères MOGA 33800 BORDEAUX",
-      "rent": 49700,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3244"
-    },
-    {
-      "tool": 48,
       "id": 351,
       "address": "29 av ABADIE 33100 BORDEAUX",
       "rent": 30872,
@@ -171,6 +163,14 @@
       "rent": 39755,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330"
+    },
+    {
+      "tool": 48,
+      "id": 3244,
+      "address": "64 boulevard des frères MOGA 33800 BORDEAUX",
+      "rent": 49700,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3244"
     }
   ]
 }
