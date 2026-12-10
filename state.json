@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 16
+    "48": 18
   },
   "items": [
     {
@@ -131,6 +131,22 @@
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282"
+    },
+    {
+      "tool": 48,
+      "id": 1483,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1483"
+    },
+    {
+      "tool": 48,
+      "id": 16,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 28373,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
     }
   ]
 }
