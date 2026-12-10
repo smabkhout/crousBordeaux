@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 19
+    "48": 20
   },
   "items": [
     {
@@ -139,6 +139,14 @@
       "rent": 28200,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1483"
+    },
+    {
+      "tool": 48,
+      "id": 1660,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660"
     },
     {
       "tool": 48,
