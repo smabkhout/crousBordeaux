@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 20
+    "48": 19
   },
   "items": [
     {
@@ -155,14 +155,6 @@
       "rent": 42018,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/558"
-    },
-    {
-      "tool": 48,
-      "id": 715,
-      "address": "42 rue Sauteyron 33000 BORDEAUX",
-      "rent": 52971,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
     }
   ]
 }
