@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 11
+    "48": 10
   },
   "items": [
     {
@@ -83,14 +83,6 @@
       "rent": 45856,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
-    },
-    {
-      "tool": 48,
-      "id": 1438,
-      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
-      "rent": 49758,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438"
     }
   ]
 }
