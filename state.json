@@ -46,14 +46,6 @@
     },
     {
       "tool": 48,
-      "id": 569,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 45856,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
-    },
-    {
-      "tool": 48,
       "id": 970,
       "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
       "rent": 43678,
@@ -83,6 +75,14 @@
       "rent": 30872,
       "bedroomCount": 2,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/351"
+    },
+    {
+      "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
     }
   ]
 }
