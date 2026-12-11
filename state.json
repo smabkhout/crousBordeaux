@@ -54,14 +54,6 @@
     },
     {
       "tool": 48,
-      "id": 16,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 28373,
-      "bedroomCount": 2,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
-    },
-    {
-      "tool": 48,
       "id": 3248,
       "address": "717 Avenue de PARIS 33310 LORMONT",
       "rent": 39000,
@@ -75,6 +67,14 @@
       "rent": 62505,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145"
+    },
+    {
+      "tool": 48,
+      "id": 16,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 28373,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
     }
   ]
 }
