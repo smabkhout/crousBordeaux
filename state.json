@@ -22,11 +22,11 @@
     },
     {
       "tool": 48,
-      "id": 3248,
-      "address": "717 Avenue de PARIS 33310 LORMONT",
-      "rent": 39000,
+      "id": 2249,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "rent": 26400,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249"
     },
     {
       "tool": 48,
@@ -70,11 +70,11 @@
     },
     {
       "tool": 48,
-      "id": 2249,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "rent": 26400,
+      "id": 3248,
+      "address": "717 Avenue de PARIS 33310 LORMONT",
+      "rent": 39000,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
     }
   ]
 }
