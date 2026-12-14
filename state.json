@@ -54,6 +54,14 @@
     },
     {
       "tool": 48,
+      "id": 2282,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282"
+    },
+    {
+      "tool": 48,
       "id": 249,
       "address": "2 Esplanade des Antilles 33600 PESSAC",
       "rent": 59188,
@@ -67,14 +75,6 @@
       "rent": 45856,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
-    },
-    {
-      "tool": 48,
-      "id": 2282,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282"
     },
     {
       "tool": 48,
