@@ -6,6 +6,14 @@
   "items": [
     {
       "tool": 48,
+      "id": 249,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
+      "rent": 59188,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249"
+    },
+    {
+      "tool": 48,
       "id": 579,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "rent": 72151,
@@ -22,6 +30,22 @@
     },
     {
       "tool": 48,
+      "id": 4,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 54902,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/4"
+    },
+    {
+      "tool": 48,
+      "id": 16,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 28373,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
+    },
+    {
+      "tool": 48,
       "id": 1566,
       "address": "10 rue Robert ESCARPIT 33600 PESSAC",
       "rent": 35779,
@@ -35,30 +59,6 @@
       "rent": 39000,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
-    },
-    {
-      "tool": 48,
-      "id": 16,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 28373,
-      "bedroomCount": 2,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
-    },
-    {
-      "tool": 48,
-      "id": 249,
-      "address": "2 Esplanade des Antilles 33600 PESSAC",
-      "rent": 59188,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249"
-    },
-    {
-      "tool": 48,
-      "id": 4,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 54902,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/4"
     }
   ]
 }
