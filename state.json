@@ -182,19 +182,19 @@
     },
     {
       "tool": 48,
-      "id": 3246,
-      "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
-      "rent": 40822,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246"
-    },
-    {
-      "tool": 48,
       "id": 3027,
       "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
       "rent": 49524,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
+    },
+    {
+      "tool": 48,
+      "id": 715,
+      "address": "42 rue Sauteyron 33000 BORDEAUX",
+      "rent": 52971,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
     }
   ]
 }
