@@ -166,14 +166,6 @@
     },
     {
       "tool": 48,
-      "id": 690,
-      "address": "42 rue Sauteyron 33000 BORDEAUX",
-      "rent": 44042,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/690"
-    },
-    {
-      "tool": 48,
       "id": 330,
       "address": "8 Rue Lucie Aubrac 33600 PESSAC",
       "rent": 39755,
@@ -195,6 +187,14 @@
       "rent": 39486,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805"
+    },
+    {
+      "tool": 48,
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
     }
   ]
 }
