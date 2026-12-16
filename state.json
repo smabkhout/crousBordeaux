@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 17
+    "48": 24
   },
   "items": [
     {
@@ -134,11 +134,67 @@
     },
     {
       "tool": 48,
+      "id": 3282,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "rent": 30000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
+    },
+    {
+      "tool": 48,
+      "id": 2808,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808"
+    },
+    {
+      "tool": 48,
+      "id": 365,
+      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
+      "rent": 57793,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
+    },
+    {
+      "tool": 48,
       "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "rent": 45856,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
+    },
+    {
+      "tool": 48,
+      "id": 2158,
+      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "rent": 39518,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+    },
+    {
+      "tool": 48,
+      "id": 1606,
+      "address": "32 - 36 CHEMIN DE POMEROL 33000 BORDEAUX",
+      "rent": 46049,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1606"
+    },
+    {
+      "tool": 48,
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
+    },
+    {
+      "tool": 48,
+      "id": 2249,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249"
     }
   ]
 }
