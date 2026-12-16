@@ -14,14 +14,6 @@
     },
     {
       "tool": 48,
-      "id": 16,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 28373,
-      "bedroomCount": 2,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
-    },
-    {
-      "tool": 48,
       "id": 1566,
       "address": "10 rue Robert ESCARPIT 33600 PESSAC",
       "rent": 35779,
@@ -54,6 +46,14 @@
     },
     {
       "tool": 48,
+      "id": 715,
+      "address": "42 rue Sauteyron 33000 BORDEAUX",
+      "rent": 52971,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
+    },
+    {
+      "tool": 48,
       "id": 579,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "rent": 72151,
@@ -62,11 +62,11 @@
     },
     {
       "tool": 48,
-      "id": 715,
-      "address": "42 rue Sauteyron 33000 BORDEAUX",
-      "rent": 52971,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/715"
+      "id": 16,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 28373,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
     }
   ]
 }
