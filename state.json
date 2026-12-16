@@ -38,6 +38,14 @@
     },
     {
       "tool": 48,
+      "id": 105,
+      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
+      "rent": 40956,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
+    },
+    {
+      "tool": 48,
       "id": 2572,
       "address": "10 Lucie Aubrac 33600 PESSAC",
       "rent": 45394,
@@ -70,11 +78,11 @@
     },
     {
       "tool": 48,
-      "id": 105,
-      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
-      "rent": 40956,
+      "id": 3282,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "rent": 30000,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
     },
     {
       "tool": 48,
@@ -99,14 +107,6 @@
       "rent": 39518,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
-    },
-    {
-      "tool": 48,
-      "id": 3282,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
-      "rent": 30000,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
     },
     {
       "tool": 48,
@@ -174,14 +174,6 @@
     },
     {
       "tool": 48,
-      "id": 659,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659"
-    },
-    {
-      "tool": 48,
       "id": 2805,
       "address": "8 rue des Tulipiers 33170 GRADIGNAN",
       "rent": 39486,
@@ -195,6 +187,14 @@
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
+    },
+    {
+      "tool": 48,
+      "id": 341,
+      "address": "29 av ABADIE 33100 BORDEAUX",
+      "rent": 38929,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/341"
     }
   ]
 }
