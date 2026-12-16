@@ -30,14 +30,6 @@
     },
     {
       "tool": 48,
-      "id": 659,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659"
-    },
-    {
-      "tool": 48,
       "id": 1566,
       "address": "10 rue Robert ESCARPIT 33600 PESSAC",
       "rent": 35779,
@@ -51,6 +43,14 @@
       "rent": 28373,
       "bedroomCount": 2,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
+    },
+    {
+      "tool": 48,
+      "id": 105,
+      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
+      "rent": 40956,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
     },
     {
       "tool": 48,
@@ -86,19 +86,19 @@
     },
     {
       "tool": 48,
-      "id": 105,
-      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
-      "rent": 40956,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
-    },
-    {
-      "tool": 48,
       "id": 2805,
       "address": "8 rue des Tulipiers 33170 GRADIGNAN",
       "rent": 39486,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805"
+    },
+    {
+      "tool": 48,
+      "id": 3282,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "rent": 30000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
     },
     {
       "tool": 48,
@@ -131,14 +131,6 @@
       "rent": 39755,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/330"
-    },
-    {
-      "tool": 48,
-      "id": 3282,
-      "address": "5 Allée Maine de Biran 33600 PESSAC",
-      "rent": 30000,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
     },
     {
       "tool": 48,
@@ -195,6 +187,14 @@
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2808"
+    },
+    {
+      "tool": 48,
+      "id": 1606,
+      "address": "32 - 36 CHEMIN DE POMEROL 33000 BORDEAUX",
+      "rent": 46049,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1606"
     }
   ]
 }
