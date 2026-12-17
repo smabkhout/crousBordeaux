@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 29
+    "48": 28
   },
   "items": [
     {
@@ -22,11 +22,27 @@
     },
     {
       "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
+    },
+    {
+      "tool": 48,
       "id": 1566,
       "address": "10 rue Robert ESCARPIT 33600 PESSAC",
       "rent": 35779,
       "bedroomCount": 4,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1566"
+    },
+    {
+      "tool": 48,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
     },
     {
       "tool": 48,
@@ -43,22 +59,6 @@
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660"
-    },
-    {
-      "tool": 48,
-      "id": 569,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 45856,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
-    },
-    {
-      "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
     },
     {
       "tool": 48,
@@ -174,14 +174,6 @@
     },
     {
       "tool": 48,
-      "id": 3027,
-      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
-      "rent": 49524,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
-    },
-    {
-      "tool": 48,
       "id": 3244,
       "address": "64 boulevard des frères MOGA 33800 BORDEAUX",
       "rent": 49700,
@@ -195,6 +187,14 @@
       "rent": 39000,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+    },
+    {
+      "tool": 48,
+      "id": 3282,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "rent": 60000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
     }
   ]
 }
