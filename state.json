@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 27
+    "48": 28
   },
   "items": [
     {
@@ -134,38 +134,6 @@
     },
     {
       "tool": 48,
-      "id": 2158,
-      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
-      "rent": 39518,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
-    },
-    {
-      "tool": 48,
-      "id": 2249,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249"
-    },
-    {
-      "tool": 48,
-      "id": 2572,
-      "address": "10 Lucie Aubrac 33600 PESSAC",
-      "rent": 45394,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2572"
-    },
-    {
-      "tool": 48,
-      "id": 2617,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 38635,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2617"
-    },
-    {
-      "tool": 48,
       "id": 2805,
       "address": "8 rue des Tulipiers 33170 GRADIGNAN",
       "rent": 39486,
@@ -195,6 +163,38 @@
       "rent": 49700,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3244"
+    },
+    {
+      "tool": 48,
+      "id": 3246,
+      "address": "1 Allée Paul Pascal Pessac 33600 PESSAC",
+      "rent": 40822,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3246"
+    },
+    {
+      "tool": 48,
+      "id": 3248,
+      "address": "717 Avenue de PARIS 33310 LORMONT",
+      "rent": 39000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+    },
+    {
+      "tool": 48,
+      "id": 3282,
+      "address": "5 Allée Maine de Biran 33600 PESSAC",
+      "rent": 60000,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3282"
+    },
+    {
+      "tool": 48,
+      "id": 2249,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2249"
     }
   ]
 }
