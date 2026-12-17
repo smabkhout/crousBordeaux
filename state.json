@@ -54,14 +54,6 @@
     },
     {
       "tool": 48,
-      "id": 2158,
-      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
-      "rent": 39518,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
-    },
-    {
-      "tool": 48,
       "id": 2572,
       "address": "10 Lucie Aubrac 33600 PESSAC",
       "rent": 45394,
@@ -86,19 +78,19 @@
     },
     {
       "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
-    },
-    {
-      "tool": 48,
       "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "rent": 45856,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
+    },
+    {
+      "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
     },
     {
       "tool": 48,
@@ -187,6 +179,14 @@
       "rent": 39000,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+    },
+    {
+      "tool": 48,
+      "id": 2158,
+      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "rent": 39518,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
     }
   ]
 }
