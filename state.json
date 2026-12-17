@@ -134,14 +134,6 @@
     },
     {
       "tool": 48,
-      "id": 2617,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 38635,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2617"
-    },
-    {
-      "tool": 48,
       "id": 16,
       "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
       "rent": 28373,
@@ -155,6 +147,14 @@
       "rent": 39486,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805"
+    },
+    {
+      "tool": 48,
+      "id": 2617,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 38635,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2617"
     }
   ]
 }
