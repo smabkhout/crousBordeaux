@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 22
+    "48": 23
   },
   "items": [
     {
@@ -179,6 +179,14 @@
       "rent": 39518,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+    },
+    {
+      "tool": 48,
+      "id": 2270,
+      "address": "9 Esplanade des Antilles 33600 PESSAC",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2270"
     }
   ]
 }
