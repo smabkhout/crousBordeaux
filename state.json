@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 24
+    "48": 23
   },
   "items": [
     {
@@ -19,14 +19,6 @@
       "rent": 28373,
       "bedroomCount": 2,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
-    },
-    {
-      "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
-      "rent": 39486,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805"
     },
     {
       "tool": 48,
