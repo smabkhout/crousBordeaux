@@ -46,19 +46,19 @@
     },
     {
       "tool": 48,
-      "id": 569,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 45856,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
-    },
-    {
-      "tool": 48,
       "id": 3027,
       "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
       "rent": 49524,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
+    },
+    {
+      "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
     },
     {
       "tool": 48,
@@ -70,11 +70,11 @@
     },
     {
       "tool": 48,
-      "id": 584,
+      "id": 569,
       "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
+      "rent": 45856,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
     },
     {
       "tool": 48,
@@ -174,19 +174,19 @@
     },
     {
       "tool": 48,
-      "id": 1660,
-      "address": "AVENUE COLLEGNO 33400 TALENCE",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660"
-    },
-    {
-      "tool": 48,
       "id": 2158,
       "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
       "rent": 39518,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+    },
+    {
+      "tool": 48,
+      "id": 1660,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1660"
     }
   ]
 }
