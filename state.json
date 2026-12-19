@@ -38,14 +38,6 @@
     },
     {
       "tool": 48,
-      "id": 365,
-      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
-      "rent": 57793,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
-    },
-    {
-      "tool": 48,
       "id": 16,
       "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
       "rent": 28373,
@@ -163,6 +155,14 @@
       "rent": 39000,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+    },
+    {
+      "tool": 48,
+      "id": 365,
+      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
+      "rent": 57793,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
     }
   ]
 }
