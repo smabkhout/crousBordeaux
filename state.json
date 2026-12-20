@@ -46,14 +46,6 @@
     },
     {
       "tool": 48,
-      "id": 3027,
-      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
-      "rent": 49524,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
-    },
-    {
-      "tool": 48,
       "id": 249,
       "address": "2 Esplanade des Antilles 33600 PESSAC",
       "rent": 59188,
@@ -118,14 +110,6 @@
     },
     {
       "tool": 48,
-      "id": 365,
-      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
-      "rent": 57793,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
-    },
-    {
-      "tool": 48,
       "id": 584,
       "address": "2 avenue Jean Babin 33600 PESSAC",
       "rent": 37925,
@@ -163,6 +147,22 @@
       "rent": 39518,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+    },
+    {
+      "tool": 48,
+      "id": 3027,
+      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
+      "rent": 49524,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
+    },
+    {
+      "tool": 48,
+      "id": 365,
+      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
+      "rent": 57793,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
     }
   ]
 }
