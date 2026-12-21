@@ -6,19 +6,19 @@
   "items": [
     {
       "tool": 48,
-      "id": 670,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/670"
-    },
-    {
-      "tool": 48,
       "id": 365,
       "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
       "rent": 57793,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
+    },
+    {
+      "tool": 48,
+      "id": 584,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 37925,
+      "bedroomCount": 4,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
     },
     {
       "tool": 48,
@@ -38,38 +38,6 @@
     },
     {
       "tool": 48,
-      "id": 584,
-      "address": "2 avenue Jean Babin 33600 PESSAC",
-      "rent": 37925,
-      "bedroomCount": 4,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/584"
-    },
-    {
-      "tool": 48,
-      "id": 700,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700"
-    },
-    {
-      "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
-    },
-    {
-      "tool": 48,
-      "id": 3244,
-      "address": "64 boulevard des frères MOGA 33800 BORDEAUX",
-      "rent": 49700,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3244"
-    },
-    {
-      "tool": 48,
       "id": 341,
       "address": "29 av ABADIE 33100 BORDEAUX",
       "rent": 38929,
@@ -86,11 +54,19 @@
     },
     {
       "tool": 48,
-      "id": 16,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 28373,
-      "bedroomCount": 2,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
+      "id": 3244,
+      "address": "64 boulevard des frères MOGA 33800 BORDEAUX",
+      "rent": 49700,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3244"
+    },
+    {
+      "tool": 48,
+      "id": 145,
+      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
+      "rent": 62505,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145"
     },
     {
       "tool": 48,
@@ -102,6 +78,14 @@
     },
     {
       "tool": 48,
+      "id": 16,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 28373,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
+    },
+    {
+      "tool": 48,
       "id": 970,
       "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
       "rent": 43678,
@@ -110,11 +94,27 @@
     },
     {
       "tool": 48,
-      "id": 145,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "rent": 62505,
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "rent": 26400,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/145"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
+    },
+    {
+      "tool": 48,
+      "id": 670,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/670"
+    },
+    {
+      "tool": 48,
+      "id": 700,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700"
     }
   ]
 }
