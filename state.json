@@ -38,6 +38,14 @@
     },
     {
       "tool": 48,
+      "id": 2158,
+      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "rent": 39518,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+    },
+    {
+      "tool": 48,
       "id": 16,
       "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
       "rent": 28373,
@@ -51,14 +59,6 @@
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1673"
-    },
-    {
-      "tool": 48,
-      "id": 2158,
-      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
-      "rent": 39518,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
     },
     {
       "tool": 48,
