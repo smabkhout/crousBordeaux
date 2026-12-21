@@ -1,9 +1,65 @@
 {
   "totals": {
     "47": 0,
-    "48": 22
+    "48": 23
   },
   "items": [
+    {
+      "tool": 48,
+      "id": 249,
+      "address": "2 Esplanade des Antilles 33600 PESSAC",
+      "rent": 59188,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249"
+    },
+    {
+      "tool": 48,
+      "id": 105,
+      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
+      "rent": 40956,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
+    },
+    {
+      "tool": 48,
+      "id": 659,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "rent": 28200,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659"
+    },
+    {
+      "tool": 48,
+      "id": 670,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/670"
+    },
+    {
+      "tool": 48,
+      "id": 700,
+      "address": "20 avenue de BARDANAC 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700"
+    },
+    {
+      "tool": 48,
+      "id": 341,
+      "address": "29 av ABADIE 33100 BORDEAUX",
+      "rent": 38929,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/341"
+    },
+    {
+      "tool": 48,
+      "id": 365,
+      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
+      "rent": 57793,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
+    },
     {
       "tool": 48,
       "id": 16,
@@ -19,6 +75,22 @@
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1673"
+    },
+    {
+      "tool": 48,
+      "id": 2158,
+      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "rent": 39518,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+    },
+    {
+      "tool": 48,
+      "id": 3027,
+      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
+      "rent": 49524,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
     },
     {
       "tool": 48,
@@ -110,75 +182,11 @@
     },
     {
       "tool": 48,
-      "id": 249,
-      "address": "2 Esplanade des Antilles 33600 PESSAC",
-      "rent": 59188,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/249"
-    },
-    {
-      "tool": 48,
-      "id": 105,
-      "address": "17 RUE DE BUDOS 33000 BORDEAUX",
-      "rent": 40956,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/105"
-    },
-    {
-      "tool": 48,
-      "id": 659,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 28200,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/659"
-    },
-    {
-      "tool": 48,
-      "id": 670,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/670"
-    },
-    {
-      "tool": 48,
-      "id": 700,
-      "address": "20 avenue de BARDANAC 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/700"
-    },
-    {
-      "tool": 48,
-      "id": 341,
+      "id": 351,
       "address": "29 av ABADIE 33100 BORDEAUX",
-      "rent": 38929,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/341"
-    },
-    {
-      "tool": 48,
-      "id": 365,
-      "address": "99-101 COURS DE LA MARNE 33000 BORDEAUX",
-      "rent": 57793,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/365"
-    },
-    {
-      "tool": 48,
-      "id": 3027,
-      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
-      "rent": 49524,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3027"
-    },
-    {
-      "tool": 48,
-      "id": 2158,
-      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
-      "rent": 39518,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+      "rent": 30872,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/351"
     }
   ]
 }
