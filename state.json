@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 26
+    "48": 28
   },
   "items": [
     {
@@ -78,19 +78,19 @@
     },
     {
       "tool": 48,
-      "id": 16,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 28373,
-      "bedroomCount": 2,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
-    },
-    {
-      "tool": 48,
       "id": 1902,
       "address": "7 avenue PEY BERLAND 33600 PESSAC",
       "rent": 26400,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
+    },
+    {
+      "tool": 48,
+      "id": 16,
+      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
+      "rent": 28373,
+      "bedroomCount": 2,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
     },
     {
       "tool": 48,
@@ -118,14 +118,6 @@
     },
     {
       "tool": 48,
-      "id": 224,
-      "address": "57 RUE SAINT JAMES 33000 bordeaux",
-      "rent": 41099,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/224"
-    },
-    {
-      "tool": 48,
       "id": 821,
       "address": "AVENUE FRANCOIS MITTERRAND 33700 MERIGNAC",
       "rent": 40204,
@@ -150,11 +142,11 @@
     },
     {
       "tool": 48,
-      "id": 2805,
-      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
-      "rent": 39486,
+      "id": 224,
+      "address": "57 RUE SAINT JAMES 33000 bordeaux",
+      "rent": 41099,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/224"
     },
     {
       "tool": 48,
@@ -182,6 +174,14 @@
     },
     {
       "tool": 48,
+      "id": 2805,
+      "address": "8 rue des Tulipiers 33170 GRADIGNAN",
+      "rent": 39486,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2805"
+    },
+    {
+      "tool": 48,
       "id": 242,
       "address": "2 Esplanade des Antilles 33600 PESSAC",
       "rent": 37806,
@@ -190,11 +190,11 @@
     },
     {
       "tool": 48,
-      "id": 3028,
-      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
-      "rent": 65802,
+      "id": 569,
+      "address": "2 avenue Jean Babin 33600 PESSAC",
+      "rent": 45856,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3028"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/569"
     }
   ]
 }
