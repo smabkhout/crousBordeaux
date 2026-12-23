@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 23
+    "48": 25
   },
   "items": [
     {
@@ -187,6 +187,14 @@
       "rent": 37806,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/242"
+    },
+    {
+      "tool": 48,
+      "id": 3028,
+      "address": "9 RUE DE LA LOUISIANE 33800 BORDEAUX",
+      "rent": 65802,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3028"
     }
   ]
 }
