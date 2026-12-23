@@ -1,7 +1,7 @@
 {
   "totals": {
     "47": 0,
-    "48": 14
+    "48": 15
   },
   "items": [
     {
@@ -78,19 +78,19 @@
     },
     {
       "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
-      "rent": 26400,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
-    },
-    {
-      "tool": 48,
       "id": 16,
       "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
       "rent": 28373,
       "bedroomCount": 2,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
+    },
+    {
+      "tool": 48,
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
     },
     {
       "tool": 48,
@@ -115,6 +115,14 @@
       "rent": 39000,
       "bedroomCount": 1,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3248"
+    },
+    {
+      "tool": 48,
+      "id": 224,
+      "address": "57 RUE SAINT JAMES 33000 bordeaux",
+      "rent": 41099,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/224"
     }
   ]
 }
