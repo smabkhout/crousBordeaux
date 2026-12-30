@@ -50,29 +50,54 @@ def query(tool_id):
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", "replace")[:300]
         print(f"tool {tool_id}: HTTP {exc.code} — {detail}", file=sys.stderr)
-        if exc.code in TRANSIENT_STATUSES:
-            raise SiteUnavailable(f"tool {tool_id}: HTTP {exc.code}") from exc
-        raise
-    except (urllib.error.URLError, TimeoutError, http.client.HTTPException) as exc:
+        raise SiteUnavailable(f"tool {tool_id}: HTTP {exc.code}") from exc
+    except (urllib.error.URLError, OSError, http.client.HTTPException) as exc:
         raise SiteUnavailable(f"tool {tool_id}: {type(exc).__name__} {exc}") from exc
-    
+
     try:
         data = json.loads(raw)
     except json.JSONDecodeError as exc:
         raise SiteUnavailable(f"tool {tool_id}: non-JSON response") from exc
-    results = data.get("results", {})
-    total = results.get("total", {}).get("value", 0)
-    items = [
-        {
-            "tool": tool_id,
-            "id": it.get("id"),
-            "address": it.get("residence", {}).get("address"),
-            "rent": it.get("occupationModes", [{}])[0].get("rent", {}).get("min"),
-            "bedroomCount": it.get("bedroomCount"),
-            "url": f"https://trouverunlogement.lescrous.fr/tools/{tool_id}/accommodations/{it.get('id')}",
-        }
-        for it in results.get("items", [])
-    ]
+    if not isinstance(data, dict) or not isinstance(data.get("results"), dict):
+        raise SiteUnavailable(f"tool {tool_id}: unexpected response structure")
+
+    results = data["results"]
+    total_data = results.get("total", {})
+    raw_items = results.get("items", [])
+    if not isinstance(total_data, dict) or not isinstance(raw_items, list):
+        raise SiteUnavailable(f"tool {tool_id}: unexpected response structure")
+
+    total = total_data.get("value", 0)
+    if not isinstance(total, (int, float)):
+        raise SiteUnavailable(f"tool {tool_id}: invalid total in response")
+
+    items = []
+    for it in raw_items:
+        if not isinstance(it, dict):
+            raise SiteUnavailable(f"tool {tool_id}: invalid listing in response")
+        residence = it.get("residence", {})
+        occupation_modes = it.get("occupationModes", [{}])
+        if not isinstance(residence, dict) or not isinstance(occupation_modes, list):
+            raise SiteUnavailable(f"tool {tool_id}: invalid listing in response")
+        first_mode = occupation_modes[0] if occupation_modes else {}
+        if not isinstance(first_mode, dict):
+            raise SiteUnavailable(f"tool {tool_id}: invalid listing in response")
+        rent = first_mode.get("rent", {})
+        if not isinstance(rent, dict):
+            raise SiteUnavailable(f"tool {tool_id}: invalid listing in response")
+        rent_value = rent.get("min")
+        if rent_value is not None and not isinstance(rent_value, (int, float)):
+            raise SiteUnavailable(f"tool {tool_id}: invalid rent in response")
+        items.append(
+            {
+                "tool": tool_id,
+                "id": it.get("id"),
+                "address": residence.get("address"),
+                "rent": rent_value,
+                "bedroomCount": it.get("bedroomCount"),
+                "url": f"https://trouverunlogement.lescrous.fr/tools/{tool_id}/accommodations/{it.get('id')}",
+            }
+        )
     return total, items
 
 
@@ -87,7 +112,7 @@ try:
 except SiteUnavailable as exc:
     print(f"skipping run, site unavailable: {exc}", file=sys.stderr)
     sys.exit(0)
-    
+
 previous_totals = None
 if STATE_FILE.exists():
     prev = json.loads(STATE_FILE.read_text())
@@ -119,4 +144,3 @@ if gh_output:
         ]
         summary = "\n".join(summary_lines) if summary_lines else "(no listings)"
         f.write("items<<EOF\n" + summary + "\nEOF\n")
-
