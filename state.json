@@ -150,43 +150,27 @@
     },
     {
       "tool": 48,
-      "id": 2282,
-      "address": "9 Esplanade des Antilles 33600 PESSAC",
-      "rent": 26400,
+      "id": 1347,
+      "address": "6 AVENUE HENRI VIZIOZ 33600 PESSAC",
+      "rent": 37403,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2282"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1347"
     },
     {
       "tool": 48,
-      "id": 2158,
-      "address": "8 AVENUE HENRI VIZIOZ 33600 PESSAC",
-      "rent": 39518,
+      "id": 1438,
+      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
+      "rent": 49758,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2158"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1438"
     },
     {
       "tool": 48,
-      "id": 1902,
-      "address": "7 avenue PEY BERLAND 33600 PESSAC",
-      "rent": 26400,
+      "id": 1459,
+      "address": "4 CHEMIN PEYDAVANT 33400 TALENCE",
+      "rent": 55383,
       "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
-    },
-    {
-      "tool": 48,
-      "id": 1905,
-      "address": "Allée Ausone / Avenue Léon Duguit 33600 PESSAC",
-      "rent": 40623,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1905"
-    },
-    {
-      "tool": 48,
-      "id": 2617,
-      "address": "13 RUE FRANCISCO FERRER 33700 MERIGNAC",
-      "rent": 38635,
-      "bedroomCount": 1,
-      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2617"
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1459"
     },
     {
       "tool": 48,
@@ -195,6 +179,22 @@
       "rent": 28373,
       "bedroomCount": 2,
       "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/16"
+    },
+    {
+      "tool": 48,
+      "id": 1707,
+      "address": "AVENUE COLLEGNO 33400 TALENCE",
+      "rent": 37500,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1707"
+    },
+    {
+      "tool": 48,
+      "id": 1902,
+      "address": "7 avenue PEY BERLAND 33600 PESSAC",
+      "rent": 26400,
+      "bedroomCount": 1,
+      "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1902"
     }
   ]
 }
